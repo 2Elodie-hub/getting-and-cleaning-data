@@ -1,0 +1,5 @@
+*.Rhistory
+.RData
+UCI HAR Dataset/
+Getting-and-Cleaning-Data.zip
+.Rproj.user
